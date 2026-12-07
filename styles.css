@@ -1,0 +1,89 @@
+:root {
+  color-scheme: light;
+  --paper: #f7f5ed;
+  --ink: #142d28;
+  --subtle: #465d54;
+  --green: #21654e;
+  --line: #d3dcd2;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: "Avenir Next", Avenir, system-ui, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.65 var(--sans); }
+a { color: inherit; text-underline-offset: .25em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid #a3531c; outline-offset: 4px; }
+p, h1, h2, h3, figure, dl, dd { margin: 0; }
+p { color: var(--subtle); }
+.wrap { width: min(100% - 3rem, 73rem); margin-inline: auto; }
+.skip { position: absolute; z-index: 2; background: white; padding: .6rem; translate: 0 -120%; }
+.skip:focus { translate: 0; }
+.site-header, .site-footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; padding-block: 1.2rem; }
+.site-header { border-bottom: 1px solid var(--line); }
+.brand, .site-header nav { display: flex; align-items: center; gap: .85rem; }
+.brand { font-weight: 750; text-decoration: none; }
+.brand span { background: var(--ink); color: white; display: grid; place-items: center; width: 2.45rem; aspect-ratio: 1; font: 1.05rem var(--serif); border-radius: 50%; }
+.site-header nav { gap: clamp(.65rem, 2.4vw, 2rem); font-size: .89rem; font-weight: 650; flex-wrap: wrap; }
+.site-header nav a { text-decoration: none; }
+.site-header nav a:hover { text-decoration: underline; }
+.nav-contact { border: 1px solid var(--line); border-radius: 99px; padding: .35rem .8rem; }
+.hero { display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; gap: clamp(2rem, 8vw, 8rem); padding-block: clamp(3rem, 7vw, 6rem); }
+.eyebrow { font-size: .75rem; font-weight: 750; text-transform: uppercase; letter-spacing: .13em; color: var(--green); }
+.dot { display: inline-block; width: .55rem; aspect-ratio: 1; background: #427e5e; border-radius: 50%; margin-right: .4rem; }
+h1, h2 { font-family: var(--serif); font-weight: 400; letter-spacing: -.065em; }
+h1 { font-size: clamp(3.75rem, 8.8vw, 8rem); line-height: .9; margin: 1.4rem 0; }
+h1 em { color: var(--green); }
+.intro { font-size: clamp(1.1rem, 2vw, 1.3rem); max-width: 32rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+.button { border: 1px solid var(--ink); padding: .75rem 1.1rem; border-radius: .35rem; font-size: .9rem; font-weight: 700; text-decoration: none; display: inline-flex; gap: 1rem; align-items: center; }
+.primary { background: var(--ink); color: white; }
+.primary:hover { background: var(--green); }
+.secondary:hover { background: #e8ede4; }
+.portrait { padding: .6rem; background: #fffdf7; border: 1px solid var(--line); border-radius: .65rem; }
+.portrait img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 4.55; object-fit: cover; object-position: center 38%; border-radius: .32rem; background: #d9ccbb; }
+.portrait figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; padding: .65rem .35rem .15rem; gap: .25rem .6rem; font-size: .78rem; color: var(--subtle); }
+.section-inner { padding-block: clamp(3rem, 6vw, 5.5rem); }
+h2 { font-size: clamp(2.6rem, 5vw, 4.6rem); line-height: 1; }
+.section-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 1rem 2rem; margin-bottom: 2rem; }
+.work, .skills { background: #e9eee5; border-block: 1px solid var(--line); }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; align-items: start; }
+.card { background: #fffdf7; border: 1px solid var(--line); border-radius: .6rem; overflow: hidden; }
+.flow { display: flex; gap: .45rem; align-items: center; justify-content: center; min-height: 6.5rem; padding: .6rem; background: #234638; color: white; font: .73rem/1.4 ui-monospace, monospace; }
+.flow span { padding: .25rem .48rem; border: 1px solid #ffffff70; border-radius: .25rem; }
+.flow b { font-size: 1rem; font-weight: 400; }
+.azure { background: #273f51; }
+.amber { background: #593e2b; }
+.card-body { padding: 1.25rem; }
+h3 { font-size: 1.17rem; line-height: 1.25; margin-block: .42rem .65rem; }
+.tags { display: flex; gap: .35rem; flex-wrap: wrap; padding: 0; margin: 1rem 0; list-style: none; }
+.tags li { border: 1px solid var(--line); border-radius: 99px; padding: .16rem .52rem; font-size: .72rem; font-weight: 650; }
+details { border-top: 1px solid var(--line); padding-top: .75rem; }
+summary { cursor: pointer; color: var(--green); font-size: .9rem; font-weight: 750; }
+details p { font-size: .9rem; margin-top: .65rem; }
+.split { display: grid; grid-template-columns: 1fr 1.65fr; gap: clamp(1.5rem, 5vw, 5rem); }
+.split h2 + p { margin-top: .9rem; }
+.timeline { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.timeline li, .education { padding-block: 1rem; border-bottom: 1px solid var(--line); }
+.timeline h3 span { font-weight: 500; }
+.skill-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; }
+.skill-grid div { border-top: 1px solid #aabdac; padding-top: .85rem; }
+dt { font-weight: 750; }
+dd { color: var(--subtle); margin-top: .3rem; }
+.contact { background: var(--ink); color: #fffdf7; }
+.contact p { color: #d3e0d5; }
+.contact a:focus-visible { outline-color: #ffbc83; }
+.contact-links a { display: flex; justify-content: space-between; border-bottom: 1px solid #788f80; padding: .8rem 0; font-weight: 650; text-decoration: none; }
+.contact-links a:first-child { border-top: 1px solid #788f80; }
+.contact-links a:hover { text-decoration: underline; }
+.site-footer { font-size: .85rem; }
+@media (max-width: 58rem) {
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 40rem) {
+  .wrap { width: calc(100% - 2rem); }
+  .site-header { flex-wrap: wrap; }
+  .hero, .split, .cards { grid-template-columns: 1fr; }
+  .portrait { width: min(100%, 25rem); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
